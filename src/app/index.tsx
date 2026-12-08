@@ -1,8 +1,9 @@
-import { StyleSheet, Text, View } from 'react-native'
+import { ScrollView, StyleSheet, Text, View } from 'react-native'
 import { Link } from 'expo-router';
 
 export default function index() {
   return (
+    <ScrollView contentContainerStyle={styles.container}>
     <View style={styles.container}>
       <Text style={styles.title}>Example this days</Text>
       <Link href="/hello" style={styles.link}>1. Hello Native</Link>
@@ -12,7 +13,9 @@ export default function index() {
       <Link href="/studentapi" style={styles.link}>5. Student จาก API</Link>
       <Link href="/proflie" style={styles.link}>6. proflie แนะนำตัว </Link>
       <Link href="/calc" style={styles.link}>7. calculate </Link>
+      <Link href="/recipes" style={styles.link}>8. Recipes </Link>
     </View>
+    </ScrollView>
   )
 }
 
